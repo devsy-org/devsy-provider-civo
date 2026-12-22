@@ -1,10 +1,14 @@
 {
+  "schedule": ["* 0-5 * * 1"],
+  "minimumReleaseAge": "30 days",
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:best-practices", "helpers:pinGitHubActionDigests"],
   "automerge": false,
   "automergeType": "pr",
   "automergeStrategy": "squash",
-  "dependencyDashboard": false,
+  "dependencyDashboard": {
+    "enabled": false
+  },
   "prConcurrentLimit": 1,
   "platformAutomerge": true,
   "postUpdateOptions": ["gomodTidy"],
